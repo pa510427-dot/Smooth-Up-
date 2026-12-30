@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/app",
+    "crates/capture",
+    "crates/config",
+    "crates/frame",
+    "crates/infer",
+    "crates/present",
+]
+
+[workspace.package]
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.75"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
